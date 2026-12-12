@@ -1521,9 +1521,32 @@
   /* 背景の指定（12/12） */
   #characters,#achievements,#company{background:var(--mint-tex) center/cover no-repeat,#8fe3d6!important;}
   #story,#follow,#archive{background:var(--cream-tex) center/cover no-repeat,#F5EFD5!important;}
+  /* ===== 画風をクレヨン手書きに統一（12/12） ===== */
+  .news-feature,.feature,.mini,.char,.cosmii-about,.story-card,.rbx,.ach-item,a.social,.more-card,.panel,.news-list,.news-archive{
+    position:relative;isolation:isolate;
+    background:linear-gradient(rgba(255,252,243,.80),rgba(255,252,243,.80)),var(--cream-tex) center/cover no-repeat,#fffaf0!important;
+    border:0!important;box-shadow:0 4px 0 rgba(150,105,60,.13)!important;}
+  .news-feature::after,.feature::after,.mini::after,.char::after,.cosmii-about::after,.story-card::after,.rbx::after,.ach-item::after,a.social::after,.more-card::after,.panel::after,.news-list::after,.news-archive::after{
+    content:"";position:absolute;inset:1px;border:2.5px solid rgba(168,112,62,.55);border-radius:inherit;pointer-events:none;z-index:5;filter:url(#crayonEdge);}
+  .feature .copy{background:transparent!important;}
+  /* ゲーム絵の背景：水玉・チェック・回転する光線をやめ、色鉛筆の色面に */
+  .feature .art,.feature:not(.is-pickup) .art,.feature.is-pickup .art,.feature.is-pickup.pk-violet .art,.feature.is-pickup.pk-mint .art{
+    background:var(--cream-tex) center/cover no-repeat,#fbe3ef!important;background-blend-mode:luminosity!important;border-bottom:0!important;}
+  .feature.is-pickup.pk-violet .art{background-color:#c9b8ff!important;}
+  .feature.is-pickup.pk-mint .art{background-color:#9fe6c6!important;}
+  .feature.is-pickup .art::before{display:none!important;}
+  .ach-media.ach-tgd{background:var(--cream-tex) center/cover no-repeat,#ffd6ec!important;background-blend-mode:luminosity!important;}
+  .ach-date,.ach-media.ach-date{background:var(--cream-tex) center/cover no-repeat,#ffe27a!important;background-blend-mode:luminosity!important;}
+  /* トップ（パソコン）：ロゴとキャラを大きく */
+  @media (min-width:901px){
+    .hero-grid{grid-template-columns:.9fr 1.1fr!important;}
+    .hero .hero-copy .hero-logo{width:min(440px,34vw)!important;}
+    .hero .head-img{width:min(560px,42vw)!important;}
+    .hero-art{width:min(760px,54vw)!important;}
+  }
 </style>
 </head>
-<body>
+<body><svg width="0" height="0" style="position:absolute" aria-hidden="true"><filter id="crayonEdge" x="-5%" y="-5%" width="110%" height="110%"><feTurbulence type="fractalNoise" baseFrequency="0.035 0.05" numOctaves="2" seed="7" result="n"/><feDisplacementMap in="SourceGraphic" in2="n" scale="4" xChannelSelector="R" yChannelSelector="G" result="d"/><feTurbulence type="fractalNoise" baseFrequency="0.9" numOctaves="1" seed="3" result="g"/><feColorMatrix in="g" type="matrix" values="0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  0 0 0 -1.4 1.25" result="ga"/><feComposite in="d" in2="ga" operator="in"/></filter></svg>
 
 <div class="clouds" aria-hidden="true">
   <div class="cloud c1"></div><div class="cloud c2"></div><div class="cloud c3"></div>
