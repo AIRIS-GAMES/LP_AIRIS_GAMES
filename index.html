@@ -123,6 +123,15 @@ html[lang="en"] .hero .head .en{display:block!important}
 @media (max-width:900px){.hero-visual{transform:translateY(42px)!important}}
 @media (max-width:600px){.games-grid>.feature.is-pickup .art{padding:26px 0!important;height:auto!important;min-height:0!important}.games-grid>.feature.is-pickup .art .game-icon{width:200px!important;height:200px!important;max-height:none!important}}
 .new-sticker .burst{fill:#22d3f2!important}.new-sticker.pick-sticker .burst{fill:#fcdd5a!important}.new-sticker text{fill:#fff!important;stroke:#0e1a52;stroke-width:4px;paint-order:stroke fill}
+/*audwidth*/@media (min-width:1025px){:root{--gutter:19.6vw!important}}
+@media (min-width:1025px) and (max-width:1799px){
+#games .games-grid.games-grid{grid-template-columns:repeat(2,minmax(0,1fr))!important;grid-auto-flow:row dense!important}
+#games .games-grid>.feature.is-pickup{grid-column:1/-1!important}
+#games .games-grid>.feature.wide-last{grid-column:auto!important;display:flex!important;flex-direction:column!important}
+#games .games-grid>.feature.wide-last .art{border-right:0!important;border-bottom:3px solid #1b2457!important;min-height:0!important}
+.more-scroll .mini{width:calc((100% - 18px) / 2)!important}
+}
+@media (min-width:1025px){header.nav,section.hero,footer.foot,.nav-mobile{--gutter:clamp(14px,2.6vw,44px)!important}}
 </style>
 </head>
 <body><svg width="0" height="0" style="position:absolute" aria-hidden="true"><filter id="crayonEdge" x="-5%" y="-5%" width="110%" height="110%"><feTurbulence type="fractalNoise" baseFrequency="0.035 0.05" numOctaves="2" seed="7" result="n"/><feDisplacementMap in="SourceGraphic" in2="n" scale="4" xChannelSelector="R" yChannelSelector="G" result="d"/><feTurbulence type="fractalNoise" baseFrequency="0.9" numOctaves="1" seed="3" result="g"/><feColorMatrix in="g" type="matrix" values="0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  0 0 0 -1.4 1.25" result="ga"/><feComposite in="d" in2="ga" operator="in"/></filter></svg>
